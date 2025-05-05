@@ -1,0 +1,11 @@
+services:
+    redis:
+        ports:
+            - "${FORWARD_REDIS_PORT:-6380}:6379"
+    mysql:
+        ports:
+            - "${FORWARD_DB_PORT:-3307}:3306"
+    laravel.test:
+        ports:
+            - "${APP_PORT:-8080}:80"
+
